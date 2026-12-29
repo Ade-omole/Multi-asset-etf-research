@@ -1,4 +1,4 @@
-# Systematic Strategy Research Pipeline
+# Multi-Asset ETF Strategy Research
 
 A four-stage quantitative research pipeline on daily ETF data (2004 – August 2026):
 
